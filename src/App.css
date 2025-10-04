@@ -1,0 +1,225 @@
+/* Todo ایپ کی بنیادی سٹائلنگ */
+.todo-app {
+  max-width: 500px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* ہیڈر سٹائلنگ */
+.todo-app h1 {
+  background: #4CAF50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+  font-size: 24px;
+}
+
+.todo-app h1 i {
+  margin-right: 10px;
+}
+
+/* ٹوڈو شامل کرنے والا سیکشن */
+.add-todo {
+  display: flex;
+  padding: 20px;
+  background: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.add-btn {
+  margin-left: 10px;
+  padding: 10px 15px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-btn:hover {
+  background: #45a049;
+}
+
+/* ٹوڈو لسٹ کا سیکشن */
+.todo-list {
+  padding: 20px;
+  min-height: 200px;
+}
+
+/* خالی لسٹ کا میسج */
+.empty-message {
+  text-align: center;
+  color: #666;
+  padding: 40px;
+}
+
+.empty-message i {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: #ddd;
+}
+
+.empty-message p {
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.empty-message small {
+  color: #999;
+}
+
+/* ہر ٹوڈو آئٹم کی سٹائلنگ */
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  transition: transform 0.2s;
+}
+
+.todo-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ٹوڈو کا مواد */
+.todo-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+}
+
+.todo-text-wrapper {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 10px;
+}
+
+.todo-icon {
+  color: #4CAF50;
+}
+
+.todo-text {
+  font-size: 16px;
+  color: #333;
+}
+
+/* ایکشن بٹنز */
+.todo-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn, .delete-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.2s;
+}
+
+.edit-btn:hover, .delete-btn:hover {
+  transform: scale(1.1);
+}
+
+.edit-btn {
+  background: #FFC107;
+}
+
+.edit-btn:hover {
+  background: #e0a800;
+}
+
+.delete-btn {
+  background: #f44336;
+}
+
+.delete-btn:hover {
+  background: #da190b;
+}
+
+/* فوٹر سیکشن */
+.footer {
+  padding: 15px 20px;
+  background: #f5f5f5;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-bar {
+  color: #666;
+  font-weight: bold;
+}
+
+.clear-all-btn {
+  padding: 8px 15px;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.clear-all-btn:hover {
+  background: #ff5252;
+}
+
+/* SweetAlert بٹنز کے لیے کلاسیں */
+.swal-confirm-btn {
+  background-color: #3085d6 !important;
+}
+
+.swal-cancel-btn {
+  background-color: #d33 !important;
+}
+
+/* موبائل کے لیے رسپانسیو ڈیزائن */
+@media (max-width: 480px) {
+  .todo-app {
+    margin: 10px;
+  }
+  
+  .add-todo {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .add-btn {
+    margin-left: 0;
+  }
+  
+  .footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  
+  .todo-actions {
+    gap: 5px;
+  }
+}
