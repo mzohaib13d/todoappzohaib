@@ -40,7 +40,7 @@
 ## 👨‍💻 ڈویلپر
 
 **آپ کا نام**
-- GitHub: [@your-username](https://github.com/mzohaib13d)
+- GitHub: [@mzohaib13d](https://github.com/mzohaib13d)
 - Email: mzohaib13d@gmail.com
 
 ## 🙏 شکریہ
